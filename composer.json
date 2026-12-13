@@ -16,7 +16,7 @@
   ],
   "require"           : {
     "php"               : ">=8.4.27",
-    "valkyrja/valkyrja" : "^26.24.4"
+    "valkyrja/valkyrja" : "^26.24.5"
   },
   "autoload"          : {
     "psr-4" : {
