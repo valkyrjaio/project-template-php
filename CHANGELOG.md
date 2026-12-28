@@ -1,6 +1,10 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-php/compare/v26.0.120...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-php/compare/v26.0.121...26.x)
+
+## [v26.0.121](https://github.com/valkyrjaio/project-template-php/compare/v26.0.120...v26.0.121) - 2026-12-28
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-php/pull/532
 
 ## [v26.0.120](https://github.com/valkyrjaio/project-template-php/compare/v26.0.119...v26.0.120) - 2026-12-27
 
