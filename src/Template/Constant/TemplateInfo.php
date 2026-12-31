@@ -19,12 +19,12 @@ final class TemplateInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.0.123';
+    public const string VERSION = '26.0.124';
 
     /**
      * The package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 30 2026 13:31:22 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 31 2026 13:49:56 MST';
 }
