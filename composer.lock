@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1b226d8179cd15f6b1ea3627e4f86203",
+    "content-hash": "9e4fd705fa4f776ab72ac82971cd2332",
     "packages": [
         {
             "name": "psr/container",
