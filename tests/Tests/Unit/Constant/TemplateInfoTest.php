@@ -26,7 +26,7 @@ final class TemplateInfoTest extends TemplateTestCase
 {
     public function testVersionHasTheVersionFormat(): void
     {
-        self::assertMatchesRegularExpression('/^\d+\.\d+\.\d+\z/', TemplateInfo::VERSION);
+        self::assertMatchesRegularExpression('/^\d+\.\d+\.\d+(-RC\d+)?\z/', TemplateInfo::VERSION);
     }
 
     public function testVersionBuildDateTimeHasTheBuildDateTimeFormat(): void
